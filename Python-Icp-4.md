@@ -36,3 +36,27 @@ The accuracy of training set is 0.95 and of testing set is 1.0
 ![](https://github.com/sushmamanne/Python/raw/master/Python/ICP4/documentation/1graph.PNG?raw=true)
 
 
+Implement linear SVM method using scikit library. Use the same dataset above. Which algorithm you got better accuracy? Can you justify why?
+use the SVM with RBF kernel on the same dataset. How the result changed?
+Here in this program we have used Support Vector Machine Classification using linear and RBF Kernel.
+
+## **Source code**
+Support vector machine classification using linear and rbf kernal
+Import libraries and datasets
+
+![](https://github.com/sushmamanne/Python/raw/master/Python/ICP4/documentation/2.1.PNG?raw=true)
+![](https://github.com/sushmamanne/Python/raw/master/Python/ICP4/documentation/2.2.PNG?raw=true)
+
+Here we have fitted the SVM classification to the training and testing sets with RBF Kernel on the same data set. Also found the accuracy of both the sets.
+
+![](https://github.com/sushmamanne/Python/raw/master/Python/ICP4/documentation/2.3.PNG?raw=true)
+
+## **Output**
+
+![](https://github.com/sushmamanne/Python/raw/master/Python/ICP4/documentation/2,3op.PNG?raw=true)
+
+
+
+
+
+
